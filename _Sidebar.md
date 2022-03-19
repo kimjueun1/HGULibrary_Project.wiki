@@ -13,5 +13,5 @@
 ### 📔 학습
 
 ### 🕙 데일리 스크럼
-- [데일리스크럼노션링크]
+- [3/19][#5][#6] (https://github.com/kimjueun1/HGULibrary_Project/wiki/%5B%235%5D-3-19-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ### 💭 회고
